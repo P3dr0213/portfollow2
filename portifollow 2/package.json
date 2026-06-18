@@ -1,0 +1,24 @@
+{
+  "name": "portfolio-pedro-nascimento",
+  "version": "1.0.0",
+  "description": "Portfólio Acadêmico Digital de Pedro Miguel Fernandes do Nascimento",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "fatec",
+    "academic",
+    "html",
+    "css",
+    "js"
+  ],
+  "author": "Pedro Miguel Fernandes do Nascimento",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

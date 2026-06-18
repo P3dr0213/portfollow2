@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Pedro Miguel Fernandes do Nascimento | Portfólio Acadêmico Digital</title>
+    <meta name="description" content="Portfólio Acadêmico Digital de Pedro Miguel Fernandes do Nascimento, estudante do 3º semestre de Desenvolvimento de Software Multiplataforma. Confira projetos, habilidades, trabalhos acadêmicos e atividades.">
+    <meta name="keywords" content="Pedro Miguel Fernandes do Nascimento, Portfólio Acadêmico, Desenvolvimento de Software Multiplataforma, Full Stack, Web Developer">
+    <meta name="author" content="Pedro Miguel Fernandes do Nascimento">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pedro Miguel Fernandes do Nascimento | Portfólio Acadêmico Digital">
+    <meta property="og:description" content="Portfólio Acadêmico Digital com trajetória acadêmica, hard skills, projetos e contato profissional.">
+    <meta property="og:image" content="assets/avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Pedro Miguel Fernandes do Nascimento | Portfólio Acadêmico Digital">
+    <meta property="twitter:description" content="Portfólio Acadêmico Digital com trajetória acadêmica, hard skills, projetos e contato profissional.">
+    <meta property="twitter:image" content="assets/avatar.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS File -->
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" crossorigin src="/assets/index-CnJwldYm.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-z6jl6azf.css">
+</head>
+<body>
+    <!-- Background Blur Decorative Elements -->
+    <div class="bg-glow bg-glow-1" id="glow1"></div>
+    <div class="bg-glow bg-glow-2" id="glow2"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>PedroNascimento<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#projects" class="nav-link">Projetos</a></li>
+                    <li><a href="#academic" class="nav-link">Trabalhos</a></li>
+                    <li><a href="#timeline" class="nav-link">Eventos</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Alternar Tema" title="Alternar tema claro/escuro">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobile-menu-trigger" aria-label="Menu" aria-expanded="false">
+                    <i data-lucide="menu" class="menu-open-icon"></i>
+                    <i data-lucide="x" class="menu-close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-dropdown" id="mobile-dropdown">
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Início</a></li>
+            <li><a href="#about" class="mobile-nav-link">Sobre</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projetos</a></li>
+            <li><a href="#academic" class="mobile-nav-link">Trabalhos</a></li>
+            <li><a href="#timeline" class="mobile-nav-link">Eventos</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contato</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero / Introdução Section -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container scroll-reveal">
+                        <span class="badge badge-primary">
+                            <i data-lucide="graduation-cap" class="badge-icon"></i> DSM
+                        </span>
+                        <span class="badge badge-secondary">3º semestre</span>
+                    </div>
+                    
+                    <h1 class="hero-title scroll-reveal">
+                        Olá, eu sou <br>
+                        <span class="gradient-text text-typing" id="typing-text">Pedro Miguel</span>
+                    </h1>
+                    
+                    <p class="hero-description scroll-reveal">
+                        Estudante do <strong>3º semestre de Desenvolvimento de Software Multiplataforma</strong>. 
+                        Tenho interesse em desenvolvimento web, APIs, banco de dados e soluções digitais organizadas para problemas reais.
+                    </p>
+
+                    <div class="hero-actions scroll-reveal">
+                        <a href="#projects" class="btn btn-gradient">
+                            <i data-lucide="briefcase" class="btn-icon"></i> Ver Projetos
+                        </a>
+                        <a href="assets/docs/portfolio-design-digital.pdf" class="btn btn-outline" download>
+                            <i data-lucide="download" class="btn-icon"></i> Baixar Portfólio
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i data-lucide="mail" class="btn-icon"></i> Fale Comigo
+                        </a>
+                    </div>
+
+                    <div class="hero-socials scroll-reveal">
+                        <span class="socials-label">Conecte-se:</span>
+                        <a href="https://www.linkedin.com/in/pedro-nascimento-87a22937a" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn">
+                            <i data-lucide="briefcase-business"></i>
+                        </a>
+                        <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+                            <i data-lucide="code-2"></i>
+                        </a>
+                        <a href="mailto:contato.pedronascimento2@gmail.com" class="social-icon-link" aria-label="E-mail">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual scroll-reveal">
+                    <div class="profile-card-glow"></div>
+                    <div class="profile-card">
+                        <div class="profile-frame">
+                            <img src="/assets/avatar-Dv7nXF1n.png" alt="Pedro Miguel Fernandes do Nascimento Avatar" class="profile-img">
+                        </div>
+                        <div class="profile-details">
+                            <span class="profile-name">Pedro Miguel Fernandes do Nascimento</span>
+                            <span class="profile-title">DSM - 3º semestre</span>
+                            <div class="profile-tags">
+                                <span class="tag-pill">HTML/CSS</span>
+                                <span class="tag-pill">JavaScript</span>
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Rolar para baixo">
+                <span>Rolar</span>
+                <i data-lucide="chevron-down" class="scroll-down-arrow"></i>
+            </a>
+        </section>
+
+        <!-- About & CV Section -->
+        <section id="about" class="about-section bg-alt">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Sobre Mim & Currículo</h2>
+                    <p class="section-subtitle">Minha formação, objetivos e habilidades técnicas</p>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Text and Academic Info -->
+                    <div class="about-info scroll-reveal">
+                        <div class="glass-card about-summary-card">
+                            <h3 class="card-title"><i data-lucide="user" class="card-icon-accent"></i> Trajetória</h3>
+                            <p class="about-paragraph">
+                                Atualmente cursando Desenvolvimento de Software Multiplataforma, no 3º semestre. Minha formação é focada na construção de soluções digitais completas, passando por lógica de programação, banco de dados, APIs e interfaces web responsivas.
+                            </p>
+                            <p class="about-paragraph">
+                                Busco evoluir por meio de projetos acadêmicos e práticos, aplicando organização, resolução de problemas e aprendizado contínuo para desenvolver aplicações úteis e bem estruturadas.
+                            </p>
+                            <div class="about-actions">
+                                <a href="assets/docs/curriculo-pedro-nascimento.pdf" class="btn btn-sm btn-outline" download>
+                                    <i data-lucide="file-down" class="btn-icon-sm"></i> Baixar Currículo
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card academic-card">
+                            <h3 class="card-title"><i data-lucide="book-open" class="card-icon-accent"></i> Formação Acadêmica</h3>
+                            <div class="timeline-compact">
+                                <div class="timeline-compact-item">
+                                    <div class="timeline-compact-dot"></div>
+                                    <span class="timeline-compact-date">Em andamento - 3º semestre</span>
+                                    <h4 class="timeline-compact-title">Desenvolvimento de Software Multiplataforma</h4>
+                                    <p class="timeline-compact-desc">Curso superior de tecnologia</p>
+                                    <ul class="academic-highlights">
+                                        <li>Foco em metodologias ágeis, DevOps e engenharia de software.</li>
+                                        <li>Desenvolvimento de projetos integrados por semestre.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Habilidades & Skills -->
+                    <div class="about-skills scroll-reveal">
+                        <div class="glass-card skills-card">
+                            <div class="skills-header">
+                                <h3 class="card-title"><i data-lucide="cpu" class="card-icon-accent"></i> Competências</h3>
+                                <div class="skills-tabs">
+                                    <button class="skills-tab-btn active" data-tab="hard">Hard Skills</button>
+                                    <button class="skills-tab-btn" data-tab="soft">Soft Skills</button>
+                                </div>
+                            </div>
+
+                            <!-- Hard Skills Content -->
+                            <div class="skills-tab-content active" id="skills-hard">
+                                <div class="skills-group">
+                                    <h4 class="skills-group-title">Linguagens</h4>
+                                    <div class="skills-tags-container">
+                                        <span class="skill-badge-pill" style="--skill-color: #f7df1e"><i class="skill-icon">JS</i> JavaScript</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #3776ab"><i class="skill-icon">Py</i> Python</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #00758f"><i class="skill-icon">SQL</i> SQL</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #e34f26"><i class="skill-icon">H5</i> HTML5</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #1572b6"><i class="skill-icon">C3</i> CSS3</span>
+                                    </div>
+                                </div>
+
+                                <div class="skills-group">
+                                    <h4 class="skills-group-title">Frameworks</h4>
+                                    <div class="skills-tags-container">
+                                        <span class="skill-badge-pill" style="--skill-color: #339933"><i class="skill-icon">Nd</i> Node.js</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #000000"><i class="skill-icon">Ex</i> Express</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #000000"><i class="skill-icon">Fl</i> Flask</span>
+                                    </div>
+                                </div>
+
+                                <div class="skills-group">
+                                    <h4 class="skills-group-title">Banco de Dados</h4>
+                                    <div class="skills-tags-container">
+                                        <span class="skill-badge-pill" style="--skill-color: #4479a1"><i class="skill-icon">My</i> MySQL</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #47a248"><i class="skill-icon">Mg</i> MongoDB</span>
+                                    </div>
+                                </div>
+
+                                <div class="skills-group">
+                                    <h4 class="skills-group-title">Ferramentas & Infra</h4>
+                                    <div class="skills-tags-container">
+                                        <span class="skill-badge-pill" style="--skill-color: #f05032"><i class="skill-icon">Gt</i> Git</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #2496ed"><i class="skill-icon">Dk</i> Docker</span>
+                                        <span class="skill-badge-pill" style="--skill-color: #ff9900"><i class="skill-icon">Aw</i> AWS Cloud</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Soft Skills Content -->
+                            <div class="skills-tab-content" id="skills-soft">
+                                <div class="soft-skills-grid">
+                                    <div class="soft-skill-item">
+                                        <div class="soft-skill-label-row">
+                                            <span class="soft-skill-name">Trabalho em Equipe</span>
+                                            <span class="soft-skill-percent">90%</span>
+                                        </div>
+                                        <div class="soft-skill-bar-bg">
+                                            <div class="soft-skill-bar-fill" style="width: 90%; --fill-color: #4facfe"></div>
+                                        </div>
+                                        <p class="soft-skill-desc">Colaboração ativa em projetos integradores multidisciplinares.</p>
+                                    </div>
+
+                                    <div class="soft-skill-item">
+                                        <div class="soft-skill-label-row">
+                                            <span class="soft-skill-name">Resolução de Problemas</span>
+                                            <span class="soft-skill-percent">95%</span>
+                                        </div>
+                                        <div class="soft-skill-bar-bg">
+                                            <div class="soft-skill-bar-fill" style="width: 95%; --fill-color: #00f2fe"></div>
+                                        </div>
+                                        <p class="soft-skill-desc">Habilidade analítica testada em Hackathons e Maratonas.</p>
+                                    </div>
+
+                                    <div class="soft-skill-item">
+                                        <div class="soft-skill-label-row">
+                                            <span class="soft-skill-name">Organização e Metodologias Ágeis</span>
+                                            <span class="soft-skill-percent">85%</span>
+                                        </div>
+                                        <div class="soft-skill-bar-bg">
+                                            <div class="soft-skill-bar-fill" style="width: 85%; --fill-color: #8a2be2"></div>
+                                        </div>
+                                        <p class="soft-skill-desc">Gerenciamento ágil de tarefas utilizando metodologias como Scrum e Kanban.</p>
+                                    </div>
+
+                                    <div class="soft-skill-item">
+                                        <div class="soft-skill-label-row">
+                                            <span class="soft-skill-name">Comunicação e Apresentação</span>
+                                            <span class="soft-skill-percent">88%</span>
+                                        </div>
+                                        <div class="soft-skill-bar-bg">
+                                            <div class="soft-skill-bar-fill" style="width: 88%; --fill-color: #f35588"></div>
+                                        </div>
+                                        <p class="soft-skill-desc">Apresentações técnicas de projetos acadêmicos e defesas de protótipos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Principais Projetos</h2>
+                    <p class="section-subtitle">Vitrine de projetos desenvolvidos e soluções técnicas aplicadas</p>
+                </div>
+
+                <!-- Projects Filter Controls -->
+                <div class="projects-filter scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="api">APIs FATEC</button>
+                    <button class="filter-btn" data-filter="web">Web Full-Stack</button>
+                    <button class="filter-btn" data-filter="backend">APIs / Backend</button>
+                    <button class="filter-btn" data-filter="ml">Inteligência Artificial</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- API 1st Semester -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="api web backend">
+                        <div class="project-img-wrapper project-visual-placeholder">
+                            <i data-lucide="bar-chart-3" class="project-visual-icon"></i>
+                            <span class="project-visual-label">Comércio Exterior</span>
+                            <span class="project-badge">API 1º Semestre</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Dados Públicos</span>
+                                <span class="tag-pill">Dashboard</span>
+                                <span class="tag-pill">Análise</span>
+                            </div>
+                            <h3 class="project-title">Ferramenta de Análise de Comércio Exterior</h3>
+                            <p class="project-short-desc">
+                                Plataforma de consulta e análise de dados públicos de importação e exportação. Desenvolvi principalmente trabalho em grupo, aprendendo a colaborar com pessoas de pensamentos e ritmos diferentes.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com/Templasan/DSM---Projeto-de-API-1-Semestre" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gradient">
+                                    Ver GitHub <i data-lucide="external-link" class="btn-icon-sm"></i>
+                                </a>
+                                <a href="https://github.com/Templasan/DSM---Projeto-de-API-1-Semestre" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub API 1º Semestre">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- API 2nd Semester -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="api web backend">
+                        <div class="project-img-wrapper project-visual-placeholder">
+                            <i data-lucide="layout-dashboard" class="project-visual-icon"></i>
+                            <span class="project-visual-label">Gestão Empresarial</span>
+                            <span class="project-badge">API 2º Semestre</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Web</span>
+                                <span class="tag-pill">Dashboards</span>
+                                <span class="tag-pill">Automação</span>
+                            </div>
+                            <h3 class="project-title">Plataforma de Gestão Empresarial Integrada</h3>
+                            <p class="project-short-desc">
+                                Solução web para centralizar processos comerciais, operacionais e administrativos. Trabalhei com pessoas fora do meu ciclo social, fortalecendo adaptação, escuta ativa e colaboração.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com/P3dr0213/CodeX" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gradient">
+                                    Ver GitHub <i data-lucide="external-link" class="btn-icon-sm"></i>
+                                </a>
+                                <a href="https://github.com/P3dr0213/CodeX" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub API 2º Semestre">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- API 3rd Semester -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="api web backend">
+                        <div class="project-img-wrapper project-visual-placeholder">
+                            <i data-lucide="clock-3" class="project-visual-icon"></i>
+                            <span class="project-visual-label">Apontamento de Horas</span>
+                            <span class="project-badge">API 3º Semestre</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Projetos</span>
+                                <span class="tag-pill">Relatórios</span>
+                                <span class="tag-pill">Custos</span>
+                            </div>
+                            <h3 class="project-title">Plataforma de Apontamento de Horas</h3>
+                            <p class="project-short-desc">
+                                Sistema para registro de horas, projetos, clientes e recursos. Desenvolvi mais comunicação após mudanças difíceis de equipe, precisando alinhar expectativas e reconstruir minha forma de colaborar.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    GitHub em breve <i data-lucide="external-link" class="btn-icon-sm"></i>
+                                </a>
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Pedro Nascimento">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- AutoManager -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="web backend">
+                        <div class="project-img-wrapper project-visual-placeholder">
+                            <i data-lucide="car-front" class="project-visual-icon"></i>
+                            <span class="project-visual-label">Loja Automotiva</span>
+                            <span class="project-badge">Dev Web III</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Spring Boot</span>
+                                <span class="tag-pill">JWT</span>
+                                <span class="tag-pill">JPA</span>
+                                <span class="tag-pill">HATEOAS</span>
+                            </div>
+                            <h3 class="project-title">AutoManager — Gestão para Loja Automotiva</h3>
+                            <p class="project-short-desc">
+                                Sistema web incremental para loja automotiva. Desenvolvi organização e responsabilidade técnica ao evoluir entregas por etapas, mantendo consistência entre requisitos, código e documentação.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn btn-sm btn-gradient open-modal-btn" data-modal="modal-automanager">
+                                    Ver Repositórios <i data-lucide="arrow-right" class="btn-icon-sm"></i>
+                                </button>
+                                <a href="https://github.com/P3dr0213/AVV_DevwebIII" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub AutoManager">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Atlantis -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="web backend">
+                        <div class="project-img-wrapper project-visual-placeholder">
+                            <i data-lucide="waves" class="project-visual-icon"></i>
+                            <span class="project-visual-label">Parques Aquáticos</span>
+                            <span class="project-badge">Técnicas II</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">SPA</span>
+                                <span class="tag-pill">Prototype</span>
+                                <span class="tag-pill">Builder</span>
+                                <span class="tag-pill">MVP</span>
+                            </div>
+                            <h3 class="project-title">Atlantis — Gestão para Parques Aquáticos</h3>
+                            <p class="project-short-desc">
+                                Sistema desenvolvido do MVP à primeira versão estável. Trabalhei persistência e aprendizado contínuo ao refatorar soluções, aplicar padrões de projeto e integrar funcionalidades em uma SPA.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn btn-sm btn-gradient open-modal-btn" data-modal="modal-atlantis">
+                                    Ver Repositórios <i data-lucide="arrow-right" class="btn-icon-sm"></i>
+                                </button>
+                                <a href="https://github.com/P3dr0213/AVV_TPII" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Atlantis">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 1 -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="web backend">
+                        <div class="project-img-wrapper">
+                            <img src="/assets/task_manager-Ci0LCacv.png" alt="Sistema de Gerenciamento de Tarefas Mockup" class="project-img">
+                            <span class="project-badge">Destaque</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Node.js</span>
+                                <span class="tag-pill">Express</span>
+                                <span class="tag-pill">MongoDB</span>
+                                <span class="tag-pill">JS Vanilla</span>
+                            </div>
+                            <h3 class="project-title">Sistema de Gerenciamento de Tarefas</h3>
+                            <p class="project-short-desc">
+                                Sistema completo para gestão ágil de tarefas em equipe inspirado no Trello, com interface drag-and-drop.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn btn-sm btn-gradient open-modal-btn" data-modal="modal-task-manager">
+                                    Ver Detalhes <i data-lucide="arrow-right" class="btn-icon-sm"></i>
+                                </button>
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 (ML Study) -->
+                    <article class="glass-card project-card scroll-reveal" data-categories="ml">
+                        <div class="project-img-wrapper">
+                            <img src="/assets/ml_forecast-CeKQ24ha.png" alt="Machine Learning Predictor Dashboard Mockup" class="project-img">
+                            <span class="project-badge">Projeto Acadêmico</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">Flask</span>
+                                <span class="tag-pill">TensorFlow</span>
+                                <span class="tag-pill">Data Science</span>
+                            </div>
+                            <h3 class="project-title">Estudo de Machine Learning em Séries Temporais</h3>
+                            <p class="project-short-desc">
+                                Estudo acadêmico sobre previsão de vendas com modelos de aprendizado de máquina e análise de dados.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn btn-sm btn-gradient open-modal-btn" data-modal="modal-ml-forecast">
+                                    Ver Detalhes <i data-lucide="arrow-right" class="btn-icon-sm"></i>
+                                </button>
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="code-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- AutoManager Modal -->
+        <div class="modal-overlay" id="modal-automanager">
+            <div class="glass-card modal-container">
+                <button class="modal-close-btn" aria-label="Fechar modal"><i data-lucide="x"></i></button>
+                <div class="modal-header">
+                    <span class="modal-subtitle">Desenvolvimento Web III</span>
+                    <h3 class="modal-title">AutoManager — Sistema de Gestão para Loja Automotiva</h3>
+                    <div class="project-tags">
+                        <span class="tag-pill">Spring Boot</span>
+                        <span class="tag-pill">Microsserviços</span>
+                        <span class="tag-pill">Spring Security</span>
+                        <span class="tag-pill">JWT</span>
+                        <span class="tag-pill">JPA/Hibernate</span>
+                        <span class="tag-pill">HATEOAS</span>
+                    </div>
+                </div>
+                <div class="modal-body-scroll">
+                    <div class="modal-grid">
+                        <div class="modal-visual">
+                            <div class="modal-placeholder-visual">
+                                <i data-lucide="car-front"></i>
+                                <span>AutoManager</span>
+                            </div>
+                            <div class="modal-links repo-list">
+                                <a href="https://github.com/P3dr0213/AVI-DevWebIII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVI</a>
+                                <a href="https://github.com/P3dr0213/AVII-DevWebIII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVII</a>
+                                <a href="https://github.com/P3dr0213/AVIII-DevWebIII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVIII</a>
+                                <a href="https://github.com/P3dr0213/AVIV-DevWebIII_" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVIV</a>
+                                <a href="https://github.com/P3dr0213/AVV_DevwebIII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gradient">AVV</a>
+                            </div>
+                        </div>
+                        <div class="modal-details">
+                            <div class="detail-section">
+                                <h4><i data-lucide="info" class="card-icon-accent-sm"></i> Descrição do Projeto</h4>
+                                <p>Sistema web construído de forma incremental ao longo da disciplina, evoluindo de um CRUD básico de clientes até uma plataforma completa para gestão de loja automotiva.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i data-lucide="check-circle" class="card-icon-accent-sm"></i> Evolução da Solução</h4>
+                                <p>A arquitetura de microsserviços com Spring Boot foi adotada desde o início, com expansões progressivas para cobrir usuários, veículos, serviços, peças e vendas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i data-lucide="shield-check" class="card-icon-accent-sm"></i> Recursos Técnicos</h4>
+                                <p>Na etapa final, foram implementadas autenticação e autorização via JWT com Spring Security, além de persistência com JPA/Hibernate e navegação de recursos com HATEOAS.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Atlantis Modal -->
+        <div class="modal-overlay" id="modal-atlantis">
+            <div class="glass-card modal-container">
+                <button class="modal-close-btn" aria-label="Fechar modal"><i data-lucide="x"></i></button>
+                <div class="modal-header">
+                    <span class="modal-subtitle">Técnicas de Programação II</span>
+                    <h3 class="modal-title">Atlantis — Sistema de Gestão para Parques Aquáticos</h3>
+                    <div class="project-tags">
+                        <span class="tag-pill">SPA</span>
+                        <span class="tag-pill">MVP</span>
+                        <span class="tag-pill">Prototype</span>
+                        <span class="tag-pill">Builder</span>
+                        <span class="tag-pill">Interface Navegável</span>
+                    </div>
+                </div>
+                <div class="modal-body-scroll">
+                    <div class="modal-grid">
+                        <div class="modal-visual">
+                            <div class="modal-placeholder-visual">
+                                <i data-lucide="waves"></i>
+                                <span>Atlantis</span>
+                            </div>
+                            <div class="modal-links repo-list">
+                                <a href="https://github.com/P3dr0213/AVI-tecnicas-de-programacaoII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVI</a>
+                                <a href="https://github.com/P3dr0213/AVII-TPII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVII</a>
+                                <a href="https://github.com/P3dr0213/AVIII-TPII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVIII</a>
+                                <a href="https://github.com/P3dr0213/AVIV_TPII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">AVIV</a>
+                                <a href="https://github.com/P3dr0213/AVV_TPII" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gradient">AVV</a>
+                            </div>
+                        </div>
+                        <div class="modal-details">
+                            <div class="detail-section">
+                                <h4><i data-lucide="info" class="card-icon-accent-sm"></i> Descrição do Projeto</h4>
+                                <p>Sistema desenvolvido iterativamente do MVP até a primeira versão estável, cobrindo cadastro de clientes e dependentes, controle de hospedagem e tipos de acomodação.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i data-lucide="blocks" class="card-icon-accent-sm"></i> Padrões Aplicados</h4>
+                                <p>Foram aplicados padrões de projeto como Prototype e Builder ao longo do desenvolvimento, organizando a evolução das entidades e das regras do sistema.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i data-lucide="monitor" class="card-icon-accent-sm"></i> Entrega Final</h4>
+                                <p>O projeto foi encerrado com a criação de uma interface SPA navegável, integrando as funcionalidades construídas nas etapas anteriores.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 1 Modal -->
+        <div class="modal-overlay" id="modal-task-manager">
+            <div class="glass-card modal-container">
+                <button class="modal-close-btn" aria-label="Fechar modal"><i data-lucide="x"></i></button>
+                <div class="modal-header">
+                    <span class="modal-subtitle">Desenvolvimento Web & APIs</span>
+                    <h3 class="modal-title">Sistema de Gerenciamento de Tarefas (API)</h3>
+                    <div class="project-tags">
+                        <span class="tag-pill">Node.js</span>
+                        <span class="tag-pill">Express</span>
+                        <span class="tag-pill">MongoDB</span>
+                        <span class="tag-pill">HTML/CSS</span>
+                        <span class="tag-pill">JavaScript</span>
+                    </div>
+                </div>
+                <div class="modal-body-scroll">
+                    <div class="modal-grid">
+                        <div class="modal-visual">
+                            <img src="/assets/task_manager-Ci0LCacv.png" alt="Painel Kanban do Sistema de Tarefas" class="modal-img">
+                            <div class="modal-links">
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i data-lucide="code-2" class="btn-icon-sm"></i> Repositório Código
+                                </a>
+                                <a href="#" onclick="return false;" class="btn btn-sm btn-gradient disabled">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Demonstração Online
+                                </a>
+                            </div>
+                        </div>
+                        <div class="modal-details">
+                            <div class="detail-section">
+                                <h4><i data-lucide="info" class="card-icon-accent-sm"></i> Descrição do Projeto</h4>
+                                <p>Um sistema completo para gerenciamento de projetos e tarefas corporativas e acadêmicas, simulando as funcionalidades de arrastar e soltar (drag-and-drop) encontradas em plataformas populares como o Trello.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="alert-circle" class="card-icon-accent-sm"></i> O Problema Identificado</h4>
+                                <p>Equipes acadêmicas enfrentavam dificuldades na divisão visual de tarefas e no rastreamento do progresso em tempo real, resultando em sobrecarga e atrasos nas entregas sem um hub centralizado de atividades.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="check-circle" class="card-icon-accent-sm"></i> Solução Desenvolvida</h4>
+                                <p>Criação de um quadro Kanban dinâmico com colunas customizáveis, cadastro de projetos, atribuição de usuários, prazos e priorização. O backend em Node.js expõe uma API REST robusta que persiste os dados de forma relacional lógica no MongoDB.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="zap" class="card-icon-accent-sm"></i> Desafios Técnicos & Solução Aplicada</h4>
+                                <p>O maior desafio foi implementar o recurso drag-and-drop com sincronização instantânea de estado no servidor sem introduzir latência. A solução foi estruturar manipulação avançada de DOM utilizando eventos nativos e atualizar assincronamente o backend via requisições fetch tratadas em filas no banco.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="award" class="card-icon-accent-sm"></i> Resultados Obtidos</h4>
+                                <p>Melhoria na organização do grupo durante atividades acadêmicas, com centralização das tarefas, priorização visual e melhor acompanhamento do progresso.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 Modal -->
+        <div class="modal-overlay" id="modal-ml-forecast">
+            <div class="glass-card modal-container">
+                <button class="modal-close-btn" aria-label="Fechar modal"><i data-lucide="x"></i></button>
+                <div class="modal-header">
+                    <span class="modal-subtitle">Inteligência Artificial & Ciência de Dados</span>
+                    <h3 class="modal-title">Estudo de Machine Learning em Séries Temporais</h3>
+                    <div class="project-tags">
+                        <span class="tag-pill">Python</span>
+                        <span class="tag-pill">Flask</span>
+                        <span class="tag-pill">Keras/TensorFlow</span>
+                        <span class="tag-pill">Pandas</span>
+                        <span class="tag-pill">Scikit-Learn</span>
+                    </div>
+                </div>
+                <div class="modal-body-scroll">
+                    <div class="modal-grid">
+                        <div class="modal-visual">
+                            <img src="/assets/ml_forecast-CeKQ24ha.png" alt="Gráficos de Previsão de Modelos de IA" class="modal-img">
+                            <div class="modal-links">
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i data-lucide="code-2" class="btn-icon-sm"></i> Repositório Código
+                                </a>
+                                <a href="#academic" class="btn btn-sm btn-gradient close-to-link-btn" data-target="#academic">
+                                    <i data-lucide="file-text" class="btn-icon-sm"></i> Ver Trabalho Acadêmico
+                                </a>
+                            </div>
+                        </div>
+                        <div class="modal-details">
+                            <div class="detail-section">
+                                <h4><i data-lucide="info" class="card-icon-accent-sm"></i> Descrição do Projeto</h4>
+                                <p>Estudo acadêmico aplicado sobre o uso de modelos de aprendizado de máquina para análise de séries temporais e previsão de demanda.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="alert-circle" class="card-icon-accent-sm"></i> O Problema Identificado</h4>
+                                <p>Sazonalidade agressiva de eventos promocionais (Black Friday, Natal) e flutuações econômicas causam superdimensionamento ou escassez de estoque em pequenas e médias lojas digitais.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="check-circle" class="card-icon-accent-sm"></i> Solução Desenvolvida</h4>
+                                <p>Construção de uma arquitetura baseada em camadas LSTM (Long Short-Term Memory). O pipeline recebe dados brutos, aplica técnicas de normalização e diferenciação estatística, treina o modelo preditivo e expõe os resultados através de uma interface web minimalista gerada via Flask.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="zap" class="card-icon-accent-sm"></i> Desafios Técnicos & Solução Aplicada</h4>
+                                <p>Lidar com valores nulos e ruídos agressivos nos dados históricos de vendas. Foi necessário projetar um pipeline automatizado de Feature Engineering com suavização exponencial e janelamento temporal customizado antes do input no modelo.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4><i data-lucide="award" class="card-icon-accent-sm"></i> Resultados Obtidos</h4>
+                                <p>O estudo consolidou um pipeline de análise com preparação de dados, treino de modelo e visualização dos resultados em interface web.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Academic Documents Section -->
+        <section id="academic" class="academic-section bg-alt">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Trabalhos Acadêmicos & Artigos</h2>
+                    <p class="section-subtitle">Relatórios, estudos e entregas desenvolvidas durante o curso</p>
+                </div>
+
+                <div class="academic-grid">
+                    <!-- Portfolio PDF Card -->
+                    <div class="glass-card academic-doc-card scroll-reveal">
+                        <div class="doc-icon-wrapper">
+                            <i data-lucide="download" class="doc-icon"></i>
+                        </div>
+                        <div class="doc-content">
+                            <span class="doc-category">Portfólio em PDF</span>
+                            <h3 class="doc-title">Portfólio Design Digital</h3>
+                            <p class="doc-abstract">
+                                <strong>Resumo:</strong> Versão em PDF do portfólio acadêmico digital, reunindo apresentação, formação, habilidades, projetos, atividades e canais de contato em um material pronto para consulta e compartilhamento.
+                            </p>
+                            <div class="doc-meta">
+                                <span><i data-lucide="calendar"></i> 2026</span>
+                                <span><i data-lucide="file-down"></i> PDF para download</span>
+                            </div>
+                            <div class="doc-actions">
+                                <a href="assets/docs/portfolio-design-digital.pdf" class="btn btn-sm btn-gradient" download>
+                                    <i data-lucide="download" class="btn-icon-sm"></i> Baixar PDF
+                                </a>
+                                <a href="assets/docs/portfolio-design-digital.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Abrir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic Work Card -->
+                    <div class="glass-card academic-doc-card scroll-reveal">
+                        <div class="doc-icon-wrapper">
+                            <i data-lucide="file-text" class="doc-icon"></i>
+                        </div>
+                        <div class="doc-content">
+                            <span class="doc-category">Projeto Acadêmico</span>
+                            <h3 class="doc-title">Sistema de Gerenciamento de Tarefas</h3>
+                            <p class="doc-abstract">
+                                <strong>Resumo:</strong> Projeto voltado à organização de atividades em equipe, com quadro Kanban, cadastro de tarefas e acompanhamento do progresso. A proposta trabalha conceitos de interface web, lógica de negócio, integração com backend e persistência de dados.
+                            </p>
+                            <div class="doc-meta">
+                                <span><i data-lucide="calendar"></i> Em andamento</span>
+                                <span><i data-lucide="layers"></i> Desenvolvimento de Software Multiplataforma</span>
+                            </div>
+                            <div class="doc-actions">
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i data-lucide="code-2" class="btn-icon-sm"></i> Repositório
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article Card -->
+                    <div class="glass-card academic-doc-card scroll-reveal">
+                        <div class="doc-icon-wrapper">
+                            <i data-lucide="file-spreadsheet" class="doc-icon"></i>
+                        </div>
+                        <div class="doc-content">
+                            <span class="doc-category">Relatório Técnico</span>
+                            <h3 class="doc-title">Estudo de APIs e Integração Web</h3>
+                            <p class="doc-abstract">
+                                <strong>Resumo:</strong> Estudo sobre a comunicação entre frontend e backend, organização de endpoints, consumo de dados por JavaScript e boas práticas para estruturar aplicações web de forma clara e manutenível.
+                            </p>
+                            <div class="doc-meta">
+                                <span><i data-lucide="calendar"></i> 3º semestre</span>
+                                <span><i data-lucide="user-check"></i> Atividade acadêmica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline / Atividades Extracurriculares -->
+        <section id="timeline" class="timeline-section bg-alt">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Eventos & Extracurriculares</h2>
+                    <p class="section-subtitle">Participação em atividades acadêmicas, estudos e prática de desenvolvimento</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-marker">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <div class="glass-card timeline-content-card">
+                            <span class="timeline-date">3º semestre</span>
+                            <h3 class="timeline-title">Projetos Integradores do Curso</h3>
+                            <span class="timeline-role">Desenvolvimento em equipe</span>
+                            <p class="timeline-text">
+                                Participação em atividades práticas com planejamento, divisão de tarefas, versionamento de código e apresentação de soluções digitais.
+                            </p>
+                            <div class="timeline-achievement">
+                                <i data-lucide="star"></i> Foco em colaboração, organização e evolução técnica.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-marker">
+                            <i data-lucide="presentation"></i>
+                        </div>
+                        <div class="glass-card timeline-content-card">
+                            <span class="timeline-date">2026</span>
+                            <h3 class="timeline-title">Estudos em Desenvolvimento Web</h3>
+                            <span class="timeline-role">Aprendizado contínuo</span>
+                            <p class="timeline-text">
+                                Prática com HTML, CSS, JavaScript, APIs, banco de dados e organização de interfaces responsivas para aplicações acadêmicas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-marker">
+                            <i data-lucide="trophy"></i>
+                        </div>
+                        <div class="glass-card timeline-content-card highlight-timeline">
+                            <span class="timeline-date">2026</span>
+                            <h3 class="timeline-title">Portfólio Acadêmico Digital</h3>
+                            <span class="timeline-role">Registro da trajetória</span>
+                            <p class="timeline-text">
+                                Organização de projetos, habilidades, trabalhos acadêmicos e canais de contato em uma página responsiva, seguindo a estrutura solicitada no PDF de Design Digital.
+                            </p>
+                            <div class="timeline-achievement">
+                                <i data-lucide="award"></i> Página preparada para atualização contínua ao longo do curso.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Contato Profissional</h2>
+                    <p class="section-subtitle">Vamos conversar sobre oportunidades e parcerias acadêmicas ou profissionais</p>
+                </div>
+
+                <div class="contact-grid contact-grid-single">
+                    <!-- Contact Info -->
+                    <div class="contact-info-panel scroll-reveal">
+                        <div class="glass-card contact-card-item">
+                            <div class="contact-icon-box"><i data-lucide="mail"></i></div>
+                            <div class="contact-text-box">
+                                <h4>E-mail</h4>
+                                <span class="contact-value" id="email-text">contato.pedronascimento2@gmail.com</span>
+                                <button class="btn-copy" id="btn-copy-email" title="Copiar e-mail">
+                                    <i data-lucide="copy" class="btn-copy-icon"></i> Copiar
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="glass-card contact-card-item">
+                            <div class="contact-icon-box"><i data-lucide="briefcase-business"></i></div>
+                            <div class="contact-text-box">
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/pedro-nascimento-87a22937a" target="_blank" rel="noopener noreferrer" class="contact-value-link">linkedin.com/in/pedro-nascimento-87a22937a <i data-lucide="external-link" class="link-arrow-icon"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card contact-card-item">
+                            <div class="contact-icon-box"><i data-lucide="code-2"></i></div>
+                            <div class="contact-text-box">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/P3dr0213" target="_blank" rel="noopener noreferrer" class="contact-value-link">github.com/P3dr0213 <i data-lucide="external-link" class="link-arrow-icon"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card contact-card-item">
+                            <div class="contact-icon-box"><i data-lucide="map-pin"></i></div>
+                            <div class="contact-text-box">
+                                <h4>Localização</h4>
+                                <span class="contact-value">Brasil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#home" class="logo">
+                    <span class="logo-accent">&lt;</span>PedroNascimento<span class="logo-accent">/&gt;</span>
+                </a>
+                <ul class="footer-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#academic">Trabalhos</a></li>
+                    <li><a href="#timeline">Eventos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pedro Miguel Fernandes do Nascimento. Desenvolvido com HTML5, CSS3 e JavaScript (ES6+).</p>
+                <p class="footer-subtext">Desenvolvimento de Software Multiplataforma - 3º semestre.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS File -->
+</body>
+</html>
