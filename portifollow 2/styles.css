@@ -1047,6 +1047,12 @@ section {
     transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+.project-img-contain {
+    object-fit: contain;
+    padding: 0.4rem;
+    background: #080b11;
+}
+
 .project-card:hover .project-img {
     transform: scale(1.05);
 }
