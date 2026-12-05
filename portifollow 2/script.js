@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // HERO DYNAMIC TYPING EFFECT
     // ==========================================================================
     const typingSpan = document.getElementById('typing-text');
-    const roles = ['Pedro Miguel', 'Estudante de DSM', '3º semestre', 'Desenvolvedor em formação'];
+    const roles = ['Pedro Miguel', 'Estudante de DSM', '4º semestre', 'Desenvolvedor em formação'];
     let roleIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
